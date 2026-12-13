@@ -1,0 +1,50 @@
+[
+  {
+    "title": "Shoe",
+    "amount": 2500,
+    "category": "Other",
+    "date": "2026-12-04",
+    "paymentMethod": "Cash",
+    "id": 1796352616632
+  },
+  {
+    "title": "Shirt",
+    "amount": 1500,
+    "category": "Other",
+    "date": "2026-12-04",
+    "paymentMethod": "Cash",
+    "id": 1796352669880
+  },
+  {
+    "title": "Semester Fee",
+    "amount": 21232,
+    "category": "Education",
+    "date": "2026-12-07",
+    "paymentMethod": "Mobile Payment",
+    "id": 1796352717064
+  },
+  {
+    "title": "Wifi bill",
+    "amount": 500,
+    "category": "Bills",
+    "date": "2026-11-30",
+    "paymentMethod": "Mobile Payment",
+    "id": 1796352770946
+  },
+  {
+    "title": "DIU Transport",
+    "amount": 3000,
+    "category": "Transport",
+    "date": "2026-09-01",
+    "paymentMethod": "Cash",
+    "id": 1796352893977
+  },
+  {
+    "title": "Snacks",
+    "amount": 250,
+    "category": "Food",
+    "date": "2026-12-04",
+    "paymentMethod": "Card",
+    "id": 1796356895409
+  }
+]
