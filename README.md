@@ -14,6 +14,6 @@ npm start
 
 ## Team
 - Maria (Leader) (251-35-439-lab): README, category filter, merging pull requests
-- Akhi: Add Expense form (add.html, add.js)
+- Tahamina: Add Expense form (add.html, add.js)
 - Omi: Edit and Details pages (edit.html, details.html)
 - Dia: Design (style.css)
