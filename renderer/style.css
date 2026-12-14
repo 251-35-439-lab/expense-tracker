@@ -71,6 +71,65 @@ button:hover {
   color: white;
 }
 
+h1 {
+  border-bottom: 3px solid #27ae60;
+  padding-bottom: 8px;
+}
+
+h2 {
+  color: #2c3e50;
+}
+
+#total {
+  color: #27ae60;
+  font-size: 1.3em;
+}
+
+table {
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+tbody tr:nth-child(even):not(:hover) {
+  background-color: #f9fbfc;
+}
+
+td button {
+  margin-top: 0;
+  padding: 5px 10px;
+  font-size: 13px;
+}
+
+#add-button,
+#save-button,
+#update-button {
+  background-color: #27ae60;
+  color: white;
+  border-color: #27ae60;
+}
+
+#add-button:hover,
+#save-button:hover,
+#update-button:hover {
+  background-color: #1e8449;
+  border-color: #1e8449;
+}
+
+button,
+tbody tr {
+  transition: background-color 0.2s;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: #3498db;
+  box-shadow: 0 0 4px #3498db;
+}
+.error {
+  color: #c0392b;
+  font-weight: bold;
+}
+
 .delete-button:hover {
   background-color: #c0392b;
 }
