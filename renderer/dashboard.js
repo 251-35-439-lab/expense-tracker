@@ -1,12 +1,21 @@
-// Get expenses and total from the main process, then show them on the page
+
 async function loadDashboard() {
-  const expenses = await window.api.getExpenses();
-  const total = await window.api.getTotal();
+    const filter = document.getElementById("filter").value;
+  let expenses = await window.api.getExpenses();
+  if (filter !== "") {
+    expenses = expenses.filter(function (e) {
+      return e.category === filter;
+    });
+  }
+  let total = 0;
+  for (let i = 0; i < expenses.length; i++) {
+    total = total + expenses[i].amount;
+  }
 
   const tableBody = document.getElementById("expense-table-body");
-  tableBody.innerHTML = ""; // clear old rows
+  tableBody.innerHTML = "";
 
-  // Create one table row for each expense
+  
   for (let i = 0; i < expenses.length; i++) {
     const expense = expenses[i];
     const row = tableBody.insertRow();
@@ -16,7 +25,7 @@ async function loadDashboard() {
     row.insertCell().textContent = expense.date;
     row.insertCell().textContent = expense.paymentMethod;
 
-    // An Actions cell with Details, Edit and Delete buttons
+    
     const actionsCell = row.insertCell();
 
     const detailsButton = document.createElement("button");
@@ -31,7 +40,7 @@ async function loadDashboard() {
       window.api.openEditWindow(expense.id);
     });
 
-    // Delete button
+    
     const deleteButton = document.createElement("button");
     deleteButton.textContent = "Delete";
     deleteButton.className = "delete-button";
@@ -41,10 +50,9 @@ async function loadDashboard() {
 
     actionsCell.appendChild(detailsButton);
     actionsCell.appendChild(editButton);
-    actionsCell.appendChild(deleteButton); // NEW
-  } // end of the for loop
-
-  // Show a message if there are no expenses
+    actionsCell.appendChild(deleteButton); 
+  }
+  
   const emptyMessage = document.getElementById("empty-message");
   if (expenses.length === 0) {
     emptyMessage.textContent = "No expenses recorded yet.";
@@ -52,18 +60,19 @@ async function loadDashboard() {
     emptyMessage.textContent = "";
   }
 
-  // Show the total
+ 
   document.getElementById("total").textContent = total;
 }
 
-loadDashboard(); // Run it when the page opens
+loadDashboard(); 
 
-// When "Add Expense" is clicked, ask the main process to open the add window
+
 document.getElementById("add-button").addEventListener("click", function () {
   window.api.openAddWindow();
 });
 
-// When main says the data changed, reload the list and total
+
 window.api.onExpensesUpdated(function () {
   loadDashboard();
 });
+document.getElementById("filter").addEventListener("change", loadDashboard);
