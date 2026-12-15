@@ -1,11 +1,11 @@
 body {
   font-family: Arial, sans-serif;
   margin: 20px;
-  background-color: #f4f6f8;
+  background-color: #f3f0fa;
 }
 
 h1 {
-  color: #2c3e50;
+  color: #4a235a;
 }
 
 table {
@@ -17,12 +17,12 @@ table {
 th,
 td {
   padding: 10px;
-  border: 1px solid #ddd;
+  border: 1px solid #d8cce8;
   text-align: left;
 }
 
 th {
-  background-color: #2c3e50;
+  background-color: #6c3483;
   color: white;
 }
 
@@ -30,6 +30,7 @@ label {
   display: block;
   margin-top: 12px;
   font-weight: bold;
+  color: #4a235a;
 }
 
 input,
@@ -38,6 +39,8 @@ select {
   padding: 8px;
   margin-top: 4px;
   box-sizing: border-box;
+  border: 1px solid #c5b3d8;
+  border-radius: 4px;
 }
 
 button {
@@ -48,29 +51,30 @@ button {
 }
 
 .error {
-  color: red;
+  color: #e74c3c;
 }
+
 .delete-button {
-  background-color: #e74c3c;
+  background-color: #e67e22;
   color: white;
   border: none;
 }
 
 tbody tr:hover {
-  background-color: #eef3f7;
+  background-color: #f0e8f8;
 }
 
 button {
-  border: 1px solid #2c3e50;
+  border: 1px solid #6c3483;
   background-color: white;
   border-radius: 4px;
 }
 
 button:hover {
-  background-color: #2c3e50;
+  background-color: #6c3483;
   color: white;
 }
 
 .delete-button:hover {
-  background-color: #c0392b;
+  background-color: #ca6f1e;
 }
